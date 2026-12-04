@@ -1,0 +1,148 @@
+{
+ "capital": 100000,
+ "realized": -340.48399999999816,
+ "position": null,
+ "trades": [
+  {
+   "date": "2026-11-03",
+   "opened": "12:58",
+   "closed": "15:15",
+   "expiry": "2026-11-09",
+   "legs": [
+    {
+     "strike": 23700.0,
+     "type": "CE",
+     "side": -1,
+     "qty": 130,
+     "entry": 176.6,
+     "ltp": 191.6,
+     "exit": 191.6
+    },
+    {
+     "strike": 23700.0,
+     "type": "PE",
+     "side": -1,
+     "qty": 130,
+     "entry": 196.05,
+     "ltp": 179.75,
+     "exit": 179.85
+    },
+    {
+     "strike": 23900.0,
+     "type": "CE",
+     "side": 1,
+     "qty": 130,
+     "entry": 94.4,
+     "ltp": 105.45,
+     "exit": 105.05
+    },
+    {
+     "strike": 23500.0,
+     "type": "PE",
+     "side": 1,
+     "qty": 130,
+     "entry": 117.55,
+     "ltp": 105,
+     "exit": 105.7
+    }
+   ],
+   "gross": 0.0,
+   "costs": 340.48,
+   "pnl": -340.48,
+   "reason": "time"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-10-30",
+   "pnl": 0.0
+  },
+  {
+   "date": "2026-11-03",
+   "pnl": -340.48
+  },
+  {
+   "date": "2026-12-03",
+   "pnl": 0.0
+  }
+ ],
+ "curve": [],
+ "log": [
+  "04-Dec 11:03:21 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:04:22 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:05:24 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:06:30 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:07:31 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:08:33 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:09:35 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:10:36 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:11:38 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:12:39 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:13:41 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:14:42 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:15:44 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:16:45 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:17:47 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:18:49 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:19:50 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:20:52 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:21:53 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:22:55 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:23:56 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:24:58 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:26:00 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:27:01 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:28:03 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:29:04 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:30:06 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:31:07 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:32:09 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:33:11 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:34:12 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:35:14 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:36:15 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:37:17 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:38:18 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:39:20 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:40:22 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:41:23 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:42:25 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:43:26 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:44:28 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:45:30 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:46:31 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:47:33 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:48:35 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:49:36 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:50:38 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:51:40 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:52:41 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:53:43 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:54:44 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:55:46 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:56:47 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:57:49 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:58:50 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 11:59:52 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 12:00:53 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 12:01:55 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 12:02:57 ERROR HTTP Error 401: Unauthorized",
+  "04-Dec 12:03:58 ERROR HTTP Error 401: Unauthorized"
+ ],
+ "rules": {
+  "lots": 1,
+  "lot": 65,
+  "wing": 200,
+  "stop": 2000,
+  "target_frac": 0.4,
+  "entry": "09:30-14:30",
+  "flat": "15:15"
+ },
+ "day": "2026-12-04",
+ "day_realized": 0.0,
+ "traded_today": false,
+ "spot": 23731.85,
+ "expiry": "2026-11-09",
+ "error": "HTTP Error 401: Unauthorized",
+ "updated": "2026-12-04T12:03:58+05:30"
+}
